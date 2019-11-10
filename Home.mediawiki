@@ -1,0 +1,3 @@
+Welcome to the hackthebox wiki!
+
+I will be creating write ups for challenges on hack the box.
